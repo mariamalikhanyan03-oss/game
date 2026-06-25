@@ -1,0 +1,68 @@
+.am{
+     background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidcHGb9yEhecQyt8fBIbh7GxltQbITToAtPaYIK5HO8mqQpCA_9vVUCnDzPfylH-1GVbHOVBXROADcJH-TiCtp7iUSQEkh2k5_e17mfPG4jsKPoBI6yhSgfwerJBd43xb-WT9qPJk1fD25/w1200-h630-p-k-no-nu/ov+e+uzum+darnal+milionater+xax.png");
+     height: 100vh;
+     background-size: cover;
+    
+}
+*{
+    margin: 0 auto;
+}
+#row {
+    width: 530px;
+   
+   
+    border-radius: 20px;
+    text-align: center;
+  
+    align-items: center;
+    margin-top: 60px
+   
+}
+
+h1 {
+    background: #415a77;
+     border-radius: 12px;
+   
+    color: gold;
+    margin-bottom: 30px;
+}
+
+p {
+    background: #415a77;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+p:hover {
+    background: gold;
+    color: black;
+    transform: scale(1.05);
+}
+#but{
+    width: 50px;
+    height: 50px;
+    background-color: #1b263b;
+    border-radius: 50%;
+    color: aliceblue;
+}
+#but1{
+     width: 100px;
+    height: 50px;
+    background-color: #1b263b;
+    color: aliceblue;
+    border-radius: 10px;
+}
+#but2{
+     width: 100px;
+    height: 50px;
+    background-color: #1b263b;
+    color: aliceblue;
+    border-radius: 10px;
+}
+#audioPlayer{
+    display:none
+}
