@@ -87,7 +87,7 @@ function render(questions) {
                 alert(`շնորհավորում եմ դու շահեցիր ${money[n-1]} դրամ`);
             }
           
-              }, 5000)
+              }, 3000)
             } else {
                 p.style.backgroundColor = "red"
                 setTimeout(() => {
@@ -97,7 +97,7 @@ function render(questions) {
                         n=0
                         render(questions)
                     }
-                }, 5000)
+                }, 3000)
 
             }
            
@@ -135,7 +135,7 @@ document.getElementById("but").addEventListener("click", function() {
                     } else {
                         alert(`շնորհավորում եմ դու շահեցիր ${money[n-1]} դրամ`);
                     }
-                  },5000);
+                  },3000);
                 }else {
                 p.style.backgroundColor = "red"
                 setTimeout(() => {
@@ -145,7 +145,7 @@ document.getElementById("but").addEventListener("click", function() {
                         n=0
                         render(questions)
                     }
-                }, 5000)
+                }, 3000)
             }
            
           }
